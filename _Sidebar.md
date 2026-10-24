@@ -5,5 +5,6 @@
 - [[How It Works|How-It-Works]]
 - [[Roadmap]]
 - [[Status]]
+- [[Version history|Version-history]]
 - [[FAQ]]
 - [[License]]
