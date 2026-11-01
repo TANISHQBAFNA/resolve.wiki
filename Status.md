@@ -1,12 +1,14 @@
 # Status
 
-_Last updated: Oct 24, 2026_
+_Last updated: Nov 1, 2026_
 
 **Current version:** 0.1.0 (pre-release). **Next:** v1.0.
 
 ## Recently merged
 | PR | Date | Change |
 |---|---|---|
+| #133 | Nov 1 | Renamed to DSCK, DSCI and DSMCK |
+| #132 | Nov 1 | MIT license |
 | #74 | Oct 23 | Use-only license |
 | #73 | Oct 23 | AI picks, off by default behind a switch |
 | #72 | Oct 23 | Generated meaning files (no change to picks) |

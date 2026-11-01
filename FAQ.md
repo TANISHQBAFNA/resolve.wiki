@@ -14,4 +14,4 @@
 
 **Is it on a package registry?** No. Install it as a plugin from GitHub.
 
-**Can I modify or redistribute it?** Not without written permission. See [[License]].
+**Can I modify or redistribute it?** Yes. Resolve is MIT licensed: keep the copyright notice and licence text. See [[License]].
